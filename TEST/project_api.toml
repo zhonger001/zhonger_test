@@ -1,0 +1,17 @@
+# 项目接口文件，如果项目有swagger可以直接取swagger.json中的接口地址。
+# 根据自己项目业务添加接口地址，按功能模块分类。
+# 举例如下
+
+[Login]
+login_url = 'http://192.168.1.7:5000/api/login'
+
+[UserManage]
+srech_user_url = 'http://192.168.1.7:5000/api/user'
+add_user_url = 'http://192.168.1.7:5000/api/user'
+edit_user_url = 'http://192.168.1.7:5000/api/user'
+delete_user_url = 'http://192.168.1.7:5000/api/user'
+
+
+
+
+

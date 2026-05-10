@@ -1,0 +1,25 @@
+# 项目配置文件
+# 项目的用户，测试用例路径，邮箱的服务协议凭证等信息
+
+[project]
+
+[project.account.admin]
+username = "admin"
+password = "123456"
+
+[project.account.user]
+username = "user"
+password = "123456"
+
+[files]
+test_case_files = ""
+
+[email_server]
+qq_email_key = ""
+qq_email_account = ""
+
+[Conftest]
+receiver = ""
+subject = "API自动化测试结果"
+success_body = "邮件内容"
+fail_body = "邮件内容"
